@@ -1,12 +1,12 @@
 {
   "plugins": {
     "vr-workshop": {
-      "version": "1.0.0",
-      "hash": "128e323fda6affaa7bc91aadf92670da7d3d89d75d036c40c1cc49c65e70c3e3"
+      "version": "1.1.0",
+      "hash": "4dbae008b90d1dacdcf5efab4dcaa4c9a14a3731e4e6882e384b8867939d5a2a"
     },
     "vr-bots": {
-      "version": "1.0.0",
-      "hash": "a615bba1206c5b6382e9f3b1f2e2c1caf808ae88add4b22f0aa6aec670a481f8"
+      "version": "1.1.0",
+      "hash": "aa8c6820c98d3d703f6cb5c0a36cc9661bba6273d2b4e7235d0327d3ebcf3993"
     },
     "research-bots": {
       "version": "1.0.0",

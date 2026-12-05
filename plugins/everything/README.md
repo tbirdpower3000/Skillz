@@ -6,7 +6,7 @@ Part of the `tbird-plugins` marketplace. This plugin holds no skills of its own:
 
 ## Installs
 
-- `vr-workshop`: Tools for building and shipping the VR-Portal browser VR games: start a new game, add home tiles, test any game in gaze and hand mode, put 3D models in the viewer, roll a change across every game, and push safely.
+- `vr-workshop`: Tools for building and shipping the VR-Portal browser VR games: start a new game, add home tiles, test any game in gaze and hand mode, put 3D models in the viewer, roll a change across every game, and push safely, make game art the house way, and drive Copper Creek.
 - `vr-bots`: The VR-Portal team of bots: dispatcher, grader, ship gate, QC, soak tester, efficiency, feel tuner, game design, art director and art sheet, product engineering, phone reports, project state and camera handoff.
 - `research-bots`: Research and design bots: hand-control research, planetary maps, browser science data fetching, fractal symmetry design and a feature-building dev bot.
 - `workspace`: Everyday workspace helpers: a token-saving task router (standard and turbo modes), a project assistant, a patcher for very large single-file pages, and a packer that groups skills into plugins.

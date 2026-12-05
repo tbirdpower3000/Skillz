@@ -11,9 +11,9 @@ Skills by tbirdpower3000 for Claude Code: VR game workshop tools, VR bots, resea
 
 ## Plugins
 
-### vr-workshop (1.0.0)
+### vr-workshop (1.1.0)
 
-Tools for building and shipping the VR-Portal browser VR games: start a new game, add home tiles, test any game in gaze and hand mode, put 3D models in the viewer, roll a change across every game, and push safely.
+Tools for building and shipping the VR-Portal browser VR games: start a new game, add home tiles, test any game in gaze and hand mode, put 3D models in the viewer, roll a change across every game, and push safely, make game art the house way, and drive Copper Creek.
 
 - `portal-tile`: Adds a new tile (a window the home provides, or a link to a web page) to the VR-Portal home screen, doing every file the checks expect.
 - `cross-game-rollout`: Survey all of tbirdpower3000's VR game repos (VR-Portal engine, Skeet-Game, VR-FruitSlicer, Zombie-Siege-VR, planetary-atlas-v15mk2, Coastline-Challenge-VR) and print a status table plus the safe o...
@@ -21,10 +21,12 @@ Tools for building and shipping the VR-Portal browser VR games: start a new game
 - `safe-push`: Publishes a finished change the owner's safe way - parse, build, the repo's own checks, version and records, grade, rebase onto other sessions' pushes, push as a command of its own, then wait for G...
 - `vr-game-driver`: Runs, plays, tests and screenshots the owner's phone-VR games (Skeet VR, Fruit Slicer VR, Zombie Siege VR, any game on the VR-Portal engine) in gaze mode, hand mode and inside the VR Portal home, w...
 - `new-vr-game`: Starts a brand-new browser VR game for tbirdpower3000's Cardboard set-up - one command makes a complete repo folder on the shared VR-Portal v1 engine (a small playable original scene, CLAUDE.md, RE...
+- `asset-pipeline`: Make and replace game art in tbirdpower3000's VR projects the way Zombie Siege's zombies were done - block out a blocky stand-in model first (written as a short list of boxes, turned into a .glb by...
+- `run-copper-creek`: Run, drive, time and screenshot Copper Creek (the third-person western in apps/frontier/).
 
 Install: `/plugin install vr-workshop@tbird-plugins`
 
-### vr-bots (1.0.0)
+### vr-bots (1.1.0)
 
 The VR-Portal team of bots: dispatcher, grader, ship gate, QC, soak tester, efficiency, feel tuner, game design, art director and art sheet, product engineering, phone reports, project state and camera handoff.
 
@@ -42,6 +44,7 @@ The VR-Portal team of bots: dispatcher, grader, ship gate, QC, soak tester, effi
 - `project-state`: Keep and read the project's memory between sessions (STATE.md): what is live, what is waiting to be tried on the phone, what is known to be wrong, what has been tried and failed, and the three-stri...
 - `ship-gate`: The gate before every push in tbirdpower3000's VR-Portal.
 - `soak-tester`: Run the checks several times over to find the flaky ones (checks that pass on some runs and fail on others, which is what turns GitHub red by timing alone), and compare two sets of runs to say what...
+- `hardware-meter`: Measure how much of the machine a run of helpers and checks uses (processor, memory, browsers open at once, time waiting for the processor) and say plainly which machine it was.
 
 Install: `/plugin install vr-bots@tbird-plugins`
 

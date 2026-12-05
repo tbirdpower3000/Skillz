@@ -23,7 +23,9 @@ across the VR Portal games, the Unreal project and general work, grouped into pl
 | vr-workshop | vr-game-driver | One headless test player for every game, in gaze and hand mode |
 | vr-workshop | cross-game-rollout | Make one change in every game, engine first |
 | vr-workshop | vr-model-viewer | Put a 3D model (Blender, STL or a description) into the VR Portal 3D viewer |
-| vr-bots | dispatcher, grader, ship-gate, qc-bot, soak-tester, efficiency-bot, feel-tuner, game-design-bot, art-director, art-sheet, product-engineer-bot, phone-report, project-state, camera-handoff-bot | The VR Portal team of review and build bots (they also live in the VR-Portal repo) |
+| vr-workshop | asset-pipeline | Make and replace game art the house way: block-out models, FBX to GLB, inspect and pack |
+| vr-workshop | run-copper-creek | Drive, time and screenshot the Copper Creek western |
+| vr-bots | dispatcher, grader, ship-gate, qc-bot, soak-tester, hardware-meter, efficiency-bot, feel-tuner, game-design-bot, art-director, art-sheet, product-engineer-bot, phone-report, project-state, camera-handoff-bot | The VR Portal team of review and build bots (they also live in the VR-Portal repo) |
 | research-bots | hand-control-research-bot, planetary-maps-bot, browser-science-fetch, fractal-symmetry-design-bot, builder-dev-bot | Research and design helpers |
 | workspace | token-router | Sends each part of a job to the cheapest model likely to do it right; standard and turbo modes |
 | workspace | project-assistant | Project board, session recaps, naming |

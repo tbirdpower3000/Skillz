@@ -20,6 +20,7 @@ Part of the `tbird-plugins` marketplace.
 - `project-state`: Keep and read the project's memory between sessions (STATE.md): what is live, what is waiting to be tried on the phone, what is known to be wrong, what has been tried and failed, and the three-stri...
 - `ship-gate`: The gate before every push in tbirdpower3000's VR-Portal.
 - `soak-tester`: Run the checks several times over to find the flaky ones (checks that pass on some runs and fail on others, which is what turns GitHub red by timing alone), and compare two sets of runs to say what...
+- `hardware-meter`: Measure how much of the machine a run of helpers and checks uses (processor, memory, browsers open at once, time waiting for the processor) and say plainly which machine it was.
 
 ## Install
 

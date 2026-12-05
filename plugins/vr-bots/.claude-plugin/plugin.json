@@ -1,6 +1,6 @@
 {
   "name": "vr-bots",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "The VR-Portal team of bots: dispatcher, grader, ship gate, QC, soak tester, efficiency, feel tuner, game design, art director and art sheet, product engineering, phone reports, project state and camera handoff.",
   "author": {
     "name": "tbirdpower3000"

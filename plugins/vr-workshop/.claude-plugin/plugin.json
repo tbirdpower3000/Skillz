@@ -1,7 +1,7 @@
 {
   "name": "vr-workshop",
-  "version": "1.0.0",
-  "description": "Tools for building and shipping the VR-Portal browser VR games: start a new game, add home tiles, test any game in gaze and hand mode, put 3D models in the viewer, roll a change across every game, and push safely.",
+  "version": "1.1.0",
+  "description": "Tools for building and shipping the VR-Portal browser VR games: start a new game, add home tiles, test any game in gaze and hand mode, put 3D models in the viewer, roll a change across every game, and push safely, make game art the house way, and drive Copper Creek.",
   "author": {
     "name": "tbirdpower3000"
   },

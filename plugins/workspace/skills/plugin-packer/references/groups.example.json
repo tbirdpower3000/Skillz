@@ -2,7 +2,7 @@
   "name": "tbird-plugins",
   "description": "Skills by tbirdpower3000 for Claude Code, grouped into plugins.",
   "owner": { "name": "tbirdpower3000" },
-  "repo": "tbirdpower3000/skillz",
+  "repo": "tbirdpower3000/claude-plugins",
   "license": "MIT",
   "plugins": [
     {
