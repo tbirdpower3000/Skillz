@@ -1,0 +1,50 @@
+{
+  "name": "{{NAME}}",
+  "repoNames": ["{{REPO}}"],
+  "titleMatch": "{{TITLE_RE}}",
+  "siteFolder": "{{REPO}}",
+  "page": "index.html",
+  "query": "stereo=1&n=4&t=15",
+  "hook": "__{{KEY}}",
+  "title": "document.querySelector('h1').textContent.trim()",
+  "modes": ["gaze", "hand"],
+  "lensKey": "vrLens",
+  "hand": { "start": { "on": true, "pinch": false } },
+
+  "setup": {
+    "gaze": [{ "eval": "K.setMode('head')" }],
+    "hand": [{ "eval": "K.setMode('hand')" }]
+  },
+  "start": "#go",
+  "playing": "K.S.phase === 'play'",
+  "finished": "K.S.phase === 'end'",
+  "finishedName": "the round plays through to its end (phase: end)",
+  "phase": "K.S.phase",
+
+  "play": {
+    "target": "K.S.target",
+    "gaze": { "look": "K.look(yaw, pitch)" },
+    "hand": { "every": 10, "for": 4, "during": { "pinch": true }, "rest": { "pinch": false } }
+  },
+
+  "facts": {
+    "version": "K.VERSION",
+    "engine": "VRE.version",
+    "phase": "K.S.phase",
+    "mode": "K.S.mode",
+    "lens": "K.lens.on",
+    "handFinder": "K.handSys.on",
+    "handSightings": "K.S.handFound",
+    "pinches": "K.S.pinches",
+    "round": "(() => { const rows = JSON.parse(localStorage.getItem('{{KEY}}Rounds') || '[]'), r = rows[rows.length - 1]; return r ? { ver: r.ver, caught: r.caught, of: r.of, secs: r.secs, mode: r.mode, hits: r.hits } : null; })()"
+  },
+  "checks": [
+    { "name": "the start page shows the game's version", "expr": "document.getElementById('ver').textContent === 'v' + K.VERSION", "show": "document.getElementById('ver').textContent" },
+    { "name": "the round is kept on the phone (the list of rounds has it)", "expr": "JSON.parse(localStorage.getItem('{{KEY}}Rounds') || '[]').length >= 1" },
+    { "name": "aimed by gaze, with no camera: every light is caught", "modes": ["gaze"], "expr": "K.S.mode === 'head' && K.S.caught === K.LIGHTS", "show": "({ mode: K.S.mode, caught: K.S.caught, of: K.LIGHTS })" },
+    { "name": "hand mode really ran: the camera and the hand finder started, and the stand-in hand was seen", "modes": ["hand"], "expr": "K.S.mode === 'hand' && !!K.handSys.on && K.S.handFound > 0", "show": "({ mode: K.S.mode, handFinder: K.handSys.on, handSightings: K.S.handFound })" },
+    { "name": "a pinch of the hand is seen as a pinch", "modes": ["hand"], "expr": "K.S.pinches > 0", "show": "K.S.pinches" }
+  ],
+
+  "inside": { "tile": "{{TITLE_RE}}", "started": "K && K.S.on", "playing": "K.S.phase === 'play'", "exit": "#leave" }
+}

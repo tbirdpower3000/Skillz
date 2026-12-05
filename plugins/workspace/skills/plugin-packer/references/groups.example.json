@@ -1,0 +1,15 @@
+{
+  "name": "tbird-plugins",
+  "description": "Skills by tbirdpower3000 for Claude Code, grouped into plugins.",
+  "owner": { "name": "tbirdpower3000" },
+  "repo": "tbirdpower3000/skillz",
+  "license": "MIT",
+  "plugins": [
+    {
+      "name": "example-plugin",
+      "description": "One sentence on what the skills in this plugin do together.",
+      "keywords": ["example", "claude-code"],
+      "skills": ["~/.claude/skills/some-skill", "/path/to/another-skill-folder"]
+    }
+  ]
+}

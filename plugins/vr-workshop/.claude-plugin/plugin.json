@@ -1,0 +1,17 @@
+{
+  "name": "vr-workshop",
+  "version": "1.0.0",
+  "description": "Tools for building and shipping the VR-Portal browser VR games: start a new game, add home tiles, test any game in gaze and hand mode, put 3D models in the viewer, roll a change across every game, and push safely.",
+  "author": {
+    "name": "tbirdpower3000"
+  },
+  "homepage": "https://github.com/tbirdpower3000/skillz",
+  "repository": "https://github.com/tbirdpower3000/skillz",
+  "license": "MIT",
+  "keywords": [
+    "vr",
+    "webxr",
+    "cardboard",
+    "portal"
+  ]
+}

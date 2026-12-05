@@ -1,0 +1,24 @@
+{
+  "name": "everything",
+  "version": "1.0.0",
+  "description": "Installs every tbirdpower3000 plugin in one step: vr-workshop, vr-bots, research-bots, workspace, writing, home-help and unreal-workshop.",
+  "author": {
+    "name": "tbirdpower3000"
+  },
+  "homepage": "https://github.com/tbirdpower3000/skillz",
+  "repository": "https://github.com/tbirdpower3000/skillz",
+  "license": "MIT",
+  "keywords": [
+    "bundle",
+    "all"
+  ],
+  "dependencies": [
+    "vr-workshop",
+    "vr-bots",
+    "research-bots",
+    "workspace",
+    "writing",
+    "home-help",
+    "unreal-workshop"
+  ]
+}

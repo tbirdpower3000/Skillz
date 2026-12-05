@@ -1,0 +1,17 @@
+{
+  "name": "home-help",
+  "version": "1.0.0",
+  "description": "Help around the house: find the right manual for home and building equipment and appliances.",
+  "author": {
+    "name": "tbirdpower3000"
+  },
+  "homepage": "https://github.com/tbirdpower3000/skillz",
+  "repository": "https://github.com/tbirdpower3000/skillz",
+  "license": "MIT",
+  "keywords": [
+    "home",
+    "manuals",
+    "hvac",
+    "appliances"
+  ]
+}

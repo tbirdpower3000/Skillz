@@ -1,0 +1,36 @@
+{
+  "name": "Zombie Siege VR",
+  "repoNames": ["Zombie-Siege-VR"],
+  "titleMatch": "Zombie Siege",
+  "siteFolder": "Zombie-Siege-VR",
+  "page": "index.html",
+  "query": "stereo=1",
+  "hook": "__zombie",
+  "title": "document.title + ' ' + document.getElementById('ver').textContent",
+  "modes": ["gaze", "hand"],
+  "hand": { "start": { "on": false, "pinch": false } },
+  "rules": "zombie-siege.rules.cjs",
+
+  "playing": "K.S.on && K.S.phase === 'play'",
+
+  "facts": {
+    "version": "document.getElementById('ver').textContent",
+    "engine": "VRE.version",
+    "phase": "K.S.phase",
+    "wave": "K.S.wave",
+    "score": "K.S.score",
+    "stopped": "K.S.kills",
+    "shots": "K.S.shots",
+    "hits": "K.S.hits",
+    "handLooks": "K.S.handLooks",
+    "handFound": "K.S.handFound"
+  },
+
+  "inside": {
+    "tile": "Zombie",
+    "store": { "zombieVRBoth": true, "zombieVRGuns": true, "zombieVRPinch": true },
+    "started": "K && K.S.on",
+    "playing": "K.S.phase === 'play'",
+    "exit": "#leave"
+  }
+}

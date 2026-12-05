@@ -1,0 +1,17 @@
+{
+  "name": "unreal-workshop",
+  "version": "1.0.0",
+  "description": "Work in Unreal Engine with Claude: connect Claude to a running Unreal Editor (on top of Epic's Unreal MCP plugin), port a web phone-VR game to Unreal C++, and the house rules for Unreal work.",
+  "author": {
+    "name": "tbirdpower3000"
+  },
+  "homepage": "https://github.com/tbirdpower3000/skillz",
+  "repository": "https://github.com/tbirdpower3000/skillz",
+  "license": "MIT",
+  "keywords": [
+    "unreal",
+    "ue5",
+    "mcp",
+    "gamedev"
+  ]
+}

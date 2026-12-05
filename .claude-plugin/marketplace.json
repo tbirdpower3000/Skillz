@@ -1,0 +1,66 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tbird-plugins",
+  "description": "Skills by tbirdpower3000 for Claude Code: VR game workshop tools, VR bots, research bots, writing, workspace helpers and home help and Unreal Engine work.",
+  "owner": {
+    "name": "tbirdpower3000"
+  },
+  "plugins": [
+    {
+      "name": "vr-workshop",
+      "description": "Tools for building and shipping the VR-Portal browser VR games: start a new game, add home tiles, test any game in gaze and hand mode, put 3D models in the viewer, roll a change across every game, and push safely.",
+      "source": "./plugins/vr-workshop",
+      "category": "development",
+      "homepage": "https://github.com/tbirdpower3000/skillz"
+    },
+    {
+      "name": "vr-bots",
+      "description": "The VR-Portal team of bots: dispatcher, grader, ship gate, QC, soak tester, efficiency, feel tuner, game design, art director and art sheet, product engineering, phone reports, project state and camera handoff.",
+      "source": "./plugins/vr-bots",
+      "category": "development",
+      "homepage": "https://github.com/tbirdpower3000/skillz"
+    },
+    {
+      "name": "research-bots",
+      "description": "Research and design bots: hand-control research, planetary maps, browser science data fetching, fractal symmetry design and a feature-building dev bot.",
+      "source": "./plugins/research-bots",
+      "category": "development",
+      "homepage": "https://github.com/tbirdpower3000/skillz"
+    },
+    {
+      "name": "workspace",
+      "description": "Everyday workspace helpers: a token-saving task router (standard and turbo modes), a project assistant, a patcher for very large single-file pages, and a packer that groups skills into plugins.",
+      "source": "./plugins/workspace",
+      "category": "development",
+      "homepage": "https://github.com/tbirdpower3000/skillz"
+    },
+    {
+      "name": "writing",
+      "description": "Writing helpers: an AI-slop detector that finds the habits that make text read as machine-written and rewrites it plainly, keeping every fact.",
+      "source": "./plugins/writing",
+      "category": "development",
+      "homepage": "https://github.com/tbirdpower3000/skillz"
+    },
+    {
+      "name": "home-help",
+      "description": "Help around the house: find the right manual for home and building equipment and appliances.",
+      "source": "./plugins/home-help",
+      "category": "development",
+      "homepage": "https://github.com/tbirdpower3000/skillz"
+    },
+    {
+      "name": "unreal-workshop",
+      "description": "Work in Unreal Engine with Claude: connect Claude to a running Unreal Editor (on top of Epic's Unreal MCP plugin), port a web phone-VR game to Unreal C++, and the house rules for Unreal work.",
+      "source": "./plugins/unreal-workshop",
+      "category": "development",
+      "homepage": "https://github.com/tbirdpower3000/skillz"
+    },
+    {
+      "name": "everything",
+      "description": "Installs every tbirdpower3000 plugin in one step: vr-workshop, vr-bots, research-bots, workspace, writing, home-help and unreal-workshop.",
+      "source": "./plugins/everything",
+      "category": "development",
+      "homepage": "https://github.com/tbirdpower3000/skillz"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Fruit Slicer VR",
+  "repoNames": ["VR-FruitSlicer"],
+  "titleMatch": "Fruit",
+  "siteFolder": "VR-FruitSlicer",
+  "page": "index.html",
+  "query": "stereo=1&n=4&t=8",
+  "hook": "__fruitVR",
+  "title": "document.querySelector('h1').textContent.trim()",
+  "modes": ["gaze", "hand"],
+  "lensKey": "vrLens",
+  "hand": { "start": { "on": true, "u": 0.5, "v": 0.45, "hw": 0.11, "thumb": 0.6 }, "crop": "roi" },
+
+  "setup": {
+    "gaze": [{ "check": "input[value=head]" }, { "uncheck": "#room" }],
+    "hand": [{ "check": "#recOn", "if": "record", "optional": true }]
+  },
+  "start": "#go",
+  "ready": "K.S.phase === 'wait'",
+  "tapToBegin": true,
+  "playing": "K.S.phase === 'play'",
+  "finished": "K.S.phase === 'end'",
+  "finishedName": "the round plays through to its end (phase: end)",
+  "phase": "K.S.phase",
+  "recording": "K.rec && K.rec.frames ? K.rec.json() : ''",
+
+  "play": {
+    "target": "K.S.fruits.find((o) => o.m.position.y > -1.2)",
+    "gaze": { "look": "K.look(yaw, pitch)", "sweepDeg": 6 },
+    "hand": { "every": 12, "for": 4, "during": { "thumb": 0.2 }, "rest": { "thumb": 0.6 } }
+  },
+
+  "facts": {
+    "version": "K.VERSION",
+    "phase": "K.S.phase",
+    "mode": "K.S.mode",
+    "lens": "K.lens.on",
+    "handFinder": "K.handSys.on",
+    "handSightings": "K.roi.found",
+    "crosshairOrBlade": "K.blade.ok",
+    "round": "(() => { const rows = JSON.parse(localStorage.getItem('fruitVRRounds') || '[]'), r = rows[rows.length - 1]; return r ? { ver: r.ver, hit: r.sliced, thrown: r.thrown, shots: r.swipes, cam: r.cam, handOn: r.handOn } : null; })()"
+  },
+  "checks": [
+    { "name": "the round is kept on the phone (the list of rounds has it)", "expr": "JSON.parse(localStorage.getItem('fruitVRRounds') || '[]').length >= 1" },
+    { "name": "aimed by gaze, with no camera: at least three in four of the fruit thrown are sliced (the old driver's healthy run: most of them, 8 of 8 when written)", "modes": ["gaze"], "expr": "K.S.mode === 'head' && ((r) => r.thrown > 0 && r.sliced * 4 >= r.thrown * 3)(JSON.parse(localStorage.getItem('fruitVRRounds') || '[]').pop() || {})", "show": "[K.S.mode, JSON.parse(localStorage.getItem('fruitVRRounds') || '[]').pop()]" },
+    { "name": "hand mode really ran: the camera and the hand finder started, and the stand-in hand was seen", "modes": ["hand"], "expr": "K.S.mode === 'hand' && !!K.handSys.on && K.roi.found > 0", "show": "({ mode: K.S.mode, handFinder: K.handSys.on, handSightings: K.roi.found })" }
+  ],
+
+  "inside": { "tile": "Fruit", "started": "K && K.S.on", "playing": "K.S.on", "exit": "#leave" }
+}

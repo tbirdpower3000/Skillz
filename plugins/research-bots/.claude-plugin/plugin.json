@@ -1,0 +1,17 @@
+{
+  "name": "research-bots",
+  "version": "1.0.0",
+  "description": "Research and design bots: hand-control research, planetary maps, browser science data fetching, fractal symmetry design and a feature-building dev bot.",
+  "author": {
+    "name": "tbirdpower3000"
+  },
+  "homepage": "https://github.com/tbirdpower3000/skillz",
+  "repository": "https://github.com/tbirdpower3000/skillz",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "maps",
+    "science",
+    "design"
+  ]
+}

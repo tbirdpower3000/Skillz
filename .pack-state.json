@@ -1,0 +1,36 @@
+{
+  "plugins": {
+    "vr-workshop": {
+      "version": "1.0.0",
+      "hash": "128e323fda6affaa7bc91aadf92670da7d3d89d75d036c40c1cc49c65e70c3e3"
+    },
+    "vr-bots": {
+      "version": "1.0.0",
+      "hash": "a615bba1206c5b6382e9f3b1f2e2c1caf808ae88add4b22f0aa6aec670a481f8"
+    },
+    "research-bots": {
+      "version": "1.0.0",
+      "hash": "1530e2e4ed9307a29807effec66734463bc5ca82a34ced58f2f1ff755b30d0a7"
+    },
+    "workspace": {
+      "version": "1.0.0",
+      "hash": "e2873704e823e31b50558c8d516dd25e1de57cf5a78b694d6cc3516b81c94069"
+    },
+    "writing": {
+      "version": "1.0.0",
+      "hash": "373f1c92dc44a26e6b32342526c24ca97c94bca037f6d37c06db0e9002939606"
+    },
+    "home-help": {
+      "version": "1.0.0",
+      "hash": "89ba443532841dc6b23fc468281b2e7bc3ef9c71d36ba58f8a08147da4ba8f8d"
+    },
+    "unreal-workshop": {
+      "version": "1.0.0",
+      "hash": "78a6919ac5f530f0757d88495c8c3c61cd6b8485f9861fdd4c72ed5444302c23"
+    },
+    "everything": {
+      "version": "1.0.0",
+      "hash": "4781c2fa1ce8f80f6844ebd6b2025f92c27518581bb359f902bcc072327a1a93"
+    }
+  }
+}

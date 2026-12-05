@@ -1,0 +1,37 @@
+name: Game checks
+# Plays a round in gaze mode and in hand mode on every push and pull request, on the shared engine as it is on
+# VR-Portal's main. The test player is in tests/vr-game-driver/ (a copy of the shared one, with this game's settings).
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: {{REPO}}
+      - name: Fetch the shared engine (VR-Portal)
+        uses: actions/checkout@v4
+        with:
+          repository: tbirdpower3000/VR-Portal
+          path: vr-portal
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the browser
+        run: |
+          npm install --no-save playwright@1.48.0
+          npx playwright install --with-deps chromium
+      - name: Play the game in gaze and hand modes
+        working-directory: {{REPO}}
+        run: NODE_PATH=$GITHUB_WORKSPACE/node_modules node tests/vr-game-driver/scripts/vr-driver.cjs --mode both --portal ../vr-portal --out test-output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pictures
+          path: {{REPO}}/test-output
